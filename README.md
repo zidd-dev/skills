@@ -27,11 +27,7 @@ npx skills add zidd-dev/skills --skill ui-kit-lint-rule -a claude-code -g
 
 Skills install into the current project by default. Use `-g` to install them for every project.
 
-This repository is private, so you need read access to `zidd-dev/skills`. If the CLI can't reach it, pass a GitHub token that can read the repo:
-
-```sh
-GH_TOKEN=$(gh auth token) npx skills add zidd-dev/skills
-```
+No GitHub token is needed for a public repository.
 
 ### Manually
 
@@ -75,3 +71,7 @@ skills/
 4. Add the skill to the table in [Available skills](#available-skills).
 
 `npx skills init my-skill` creates a starter `SKILL.md` if you prefer a template.
+
+## License
+
+[MIT](LICENSE)
